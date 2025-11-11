@@ -16,7 +16,7 @@ import Elections from "./pages/Elections";
 // import Carte from "./pages/Analyse/Carte";
 // import Resultats from "./pages/Analyse/Resultats";
 
-import BasicTables from "./pages/Tables/BasicTables";
+// import BasicTables from "./pages/Tables/BasicTables";
 import FormElements from "./pages/Forms/FormElements";
 
 import AppLayout from "./layout/AppLayout";
@@ -50,7 +50,7 @@ export default function App() {
             <Route path="/form-elements" element={<FormElements />} />
 
             {/* Tables */}
-            <Route path="/basic-tables" element={<BasicTables />} />
+            {/* <Route path="/basic-tables" element={<BasicTables />} /> */}
 
             {/* Ui Elements */}
             <Route path="/alerts" element={<Alerts />} />
